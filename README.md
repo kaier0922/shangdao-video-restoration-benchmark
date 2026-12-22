@@ -1,0 +1,33 @@
+# 《商道01》高清修复工具评测素材
+
+本目录集中保存同一片段的原片、可比路线输出、同步对照和评测说明，供学习、非商业工具评测和后续展示使用。所有同步路线对照均取第一集 38:42 起 15 秒、23fps；对照格统一为相同画面尺寸。八格/四格评测成片使用同一条原片音轨。
+
+联系：GitHub [@kaier0922](https://github.com/kaier0922)。
+
+## 推荐先看的对照成片
+
+- `商道01_38分42秒起15秒_八格对比_含SeedVR2版本标注.mp4`：八路对照。标签标明原片608×456/23fps、FlashVSR v1.1、Real-ESRGAN 0.3.0 x2plus FP16、FFmpeg 6.1.1滤镜参数、VapourSynth R82 Median、RVRT 006 DAVIS-16frames sigma 50、OpenCV 4.10.0 temporal NLM proxy参数、SeedVR2 3B Int8。
+- `商道01_38分42秒起15秒_四格对比_A_基础与FlashVSR.mp4`：原片、FlashVSR、Real-ESRGAN、传统滤镜。
+- `商道01_38分42秒起15秒_四格对比_B_时序降噪.mp4`：原片、VapourSynth、RVRT、OpenCV temporal NLM proxy。
+- `商道01_38分42秒起15秒_四格对比_C_SeedVR2.mp4`：原片、FlashVSR、SeedVR2 4K 缩小版、RVRT。
+- `商道01_38分42秒起15秒_八格对比_原版含路线状态.mp4`：早期八格；最后一格显示 VRT / KNLMeansCL 状态说明，保留作历史记录。新评测请使用含版本标签的新版。
+
+## 单路素材
+
+| 文件 | 路线 |
+|---|---|
+| `商道01_38分42秒起15秒_原片.mp4` | 统一15秒输入片段 |
+| `商道01_38分42秒起15秒_FlashVSR_v1.1_单次直出.mp4` | FlashVSR v1.1 直出 |
+| `商道01_38分42秒起15秒_Real-ESRGAN_x2plus_CUDA.mp4` | Real-ESRGAN x2plus CUDA |
+| `商道01_38分42秒起15秒_FFmpeg传统滤镜.mp4` | FFmpeg 传统滤镜基线 |
+| `商道01_38分42秒起15秒_VapourSynth_Median.mp4` | VapourSynth Median |
+| `商道01_38分42秒起15秒_RVRT_降噪_sigma50.mp4` | RVRT 官方视频降噪模型，sigma=50 |
+| `商道01_38分42秒起15秒_OpenCV_时域NLM代理.mp4` | OpenCV temporal NLM 代理实现，不是 KNLMeansCL |
+| `商道01_38分42秒-39分06秒_SeedVR2_3B_Int8_4K原成片.mp4` | 已有 SeedVR2 3B Int8 4K成片，24秒；不是本轮重新推理 |
+| `商道01_原片_38分42秒-39分06秒.mp4` | 对应24秒源片 |
+
+## 评测依据与限制
+
+详见 `高清修复工具排名与片源差异分析.md`。本次排名只针对这一份数字片源和该15秒片段。SeedVR2 对照沿用既有4K输出，并包含轻微后期对比度/饱和度调整；OpenCV NLM 是替代实现；VRT已按要求停止，KNLMeansCL插件在当前 VapourSynth 环境不兼容。这两项不作为完整画质路线成片排名。
+
+源片副本原位置均保留；本目录文件是为评测集中复制的副本。
