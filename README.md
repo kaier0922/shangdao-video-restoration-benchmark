@@ -8,6 +8,26 @@
 
 联系：GitHub [@kaier0922](https://github.com/kaier0922)。
 
+## 当前结论摘要
+
+- **综合画面首选：FlashVSR v1.1。** 这段样片的整体色彩、对比度和画面清晰感最好；短板是字幕可能发糊、涂抹或不稳定。
+- **字幕笔画候选：Real-ESRGAN 0.3.0 x2plus。** 字幕相对清楚、整体可接受；画面色彩和对比度弱于 FlashVSR，逐帧增强也有细节变化风险。
+- **SeedVR2 3B Int8：** 原成片为3840×2880，但大尺寸不等于真实4K细节；此前24秒4K推理约5.5小时，且用户认为该版画面不如普通版本，适合作路线参考，不适合当前效率要求。
+- **其余路线：** RVRT 与 OpenCV NLM 主要做降噪，噪声不明显时可能抹细节；VapourSynth Median偏柔；BasicVSR++/NanoVSR短样改善有限；CodeFormer会明显重绘脸部；RIFE v4.26只插帧、不增加真实空间细节；RealBasicVSR有油画/块状纹理，已否决。
+
+### 分辨率速览
+
+| 文件/路线 | 输出分辨率 |
+|---|---:|
+| 本次源片 | 608×456，23fps |
+| 15秒主对照中的各路线 | 统一为1024×768 |
+| 2×单路短样（BasicVSR++、NanoVSR、CodeFormer、Real-ESRGAN等） | 1216×912 |
+| NanoVSR 4×短样 | 2432×1824 |
+| SeedVR2 3B Int8原成片 | 3840×2880 |
+| 八格评测视频画布 | 4096×1632；每格1024×768 |
+
+完整排序、适用条件和测试边界见[详细评测报告](高清修复工具排名与片源差异分析.md)。
+
 ## 推荐先看的对照成片
 
 - `商道01_38分42秒起15秒_八格对比_含SeedVR2版本标注.mp4`：八路对照。标签标明原片608×456/23fps、FlashVSR v1.1、Real-ESRGAN 0.3.0 x2plus FP16、FFmpeg 6.1.1滤镜参数、VapourSynth R82 Median、RVRT 006 DAVIS-16frames sigma 50、OpenCV 4.10.0 temporal NLM proxy参数、SeedVR2 3B Int8。
