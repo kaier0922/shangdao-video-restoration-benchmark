@@ -15,6 +15,12 @@
 
 以上为 AISERVER 实测主机配置。不同机器、驱动和软件版本的速度可能不同；本报告中的耗时只代表这台测试主机。
 
+### 操作系统与显卡驱动
+
+- **操作系统：** Ubuntu 24.04 LTS（Noble）；当前运行内核 `6.8.0-151-generic`。
+- **NVIDIA 驱动：** 595.112.07，Ubuntu APT 的 `595-server` 软件包；使用预编译的 `linux-modules-nvidia-595-server` 内核模块，当前内核对应包已安装，未检测到 NVIDIA DKMS 构建记录。
+- **驱动管理方式：** 由 Ubuntu 软件包管理器安装和维护，不是通过 NVIDIA `.run` 安装程序。`nvidia-smi` 已识别 RTX 3060 和 12 GB 显存。
+
 联系：GitHub [@kaier0922](https://github.com/kaier0922)。
 
 ## 当前结论摘要
