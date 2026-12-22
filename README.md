@@ -34,7 +34,6 @@
 - `商道01_38分42秒起15秒_四格对比_A_基础与FlashVSR.mp4`：原片、FlashVSR、Real-ESRGAN、传统滤镜。
 - `商道01_38分42秒起15秒_四格对比_B_时序降噪.mp4`：原片、VapourSynth、RVRT、OpenCV temporal NLM proxy。
 - `商道01_38分42秒起15秒_四格对比_C_SeedVR2.mp4`：原片、FlashVSR、SeedVR2 4K 缩小版、RVRT。
-- `商道01_38分42秒起15秒_八格对比_原版含路线状态.mp4`：早期八格；最后一格显示 VRT / KNLMeansCL 状态说明，保留作历史记录。新评测请使用含版本标签的新版。
 
 ## 单路素材
 
