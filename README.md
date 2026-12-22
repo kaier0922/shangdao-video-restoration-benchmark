@@ -6,6 +6,15 @@
 
 本项目用于学习和非商业评测。同步对照中的路线使用同一片段、统一显示尺寸，并保留同一条原片音轨。
 
+## 测试硬件
+
+- **GPU：** NVIDIA GeForce RTX 3060，12 GB 显存；NVIDIA 驱动 595.112.07。
+- **CPU：** Intel Xeon E5-2680 v4 @ 2.40 GHz，14 核 / 28 线程。
+- **内存：** 32 GB（系统可见约 31 GiB）。
+- **系统盘/测试文件盘：** Solidigm SSDPFKNU010TZH，1 TB NVMe SSD；测试目录位于该盘上的 `/home` 文件系统。
+
+以上为 AISERVER 实测主机配置。不同机器、驱动和软件版本的速度可能不同；本报告中的耗时只代表这台测试主机。
+
 联系：GitHub [@kaier0922](https://github.com/kaier0922)。
 
 ## 当前结论摘要
